@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Cake Idea Generator</title>
+    <style>
+        body {
+            background-color: #ffe4ec;
+            color: #4b2e2e;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 40px;
+        }
+
+        .app-box {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: white;
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+
+        h1 {
+            margin-bottom: 10px;
+        }
+
+        p {
+            font-size: 18px;
+        }
+
+        button {
+            background-color: #d48a9a;
+            color: white;
+            border: none;
+            padding: 12px 22px;
+            font-size: 16px;
+            border-radius: 10px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background-color: #bf7485;
+        }
+
+        #result {
+            margin-top: 25px;
+            font-size: 24px;
+            font-weight: bold;
+            min-height: 60px;
+        }
+
+        a {
+            color: #4b2e2e;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .nav {
+            margin-bottom: 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="nav">
+        <a href="index.html">Home</a> |
+        <a href="resume.html">Resume</a> |
+        <a href="scratch.html">Cake Inspiration</a>
+    </div>
+
+    <div class="app-box">
+        <h1>Cake Idea Generator 🎂</h1>
+        <p>Click the button to generate a fun cake design idea.</p>
+
+        <button id="generateBtn">Generate Cake Idea</button>
+
+        <div id="result" aria-live="polite"></div>
+    </div>
+
+    <script>
+        (function() {
+            const flavors = ["chocolate", "vanilla", "strawberry", "red velvet", "lemon", "funfetti"];
+            const frostings = ["buttercream", "cream cheese frosting", "whipped frosting", "chocolate ganache", "strawberry frosting"];
+            const styles = ["vintage piping", "minimalist design", "floral decoration", "heart-shaped design", "birthday theme", "pastel color palette"];
+            const toppings = ["fresh berries", "pearls", "sprinkles", "piped rosettes", "ribbons", "gold accents"];
+
+            function randomFrom(arr) {
+                return arr[Math.floor(Math.random() * arr.length)];
+            }
+
+            function generateCake() {
+                const flavor = randomFrom(flavors);
+                const frosting = randomFrom(frostings);
+                const style = randomFrom(styles);
+                const topping = randomFrom(toppings);
+
+                document.getElementById("result").textContent =
+                    `A ${flavor} cake with ${frosting}, a ${style}, and ${topping}.`;
+            }
+
+            document.getElementById("generateBtn").addEventListener("click", generateCake);
+        })();
+    </script>
+
+</body>
+</html>

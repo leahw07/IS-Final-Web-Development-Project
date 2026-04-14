@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Resume — Leah Walton</title>
+    <style>
+         :root{
+              --accent:#d48a9a; /* soft pink accent */
+              --muted:#6b7280;
+              --bg:#f7fafc;
+              --card:#ffffff;
+              --maxw:900px;
+              font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+         }
+         html,body{height:100%}
+         body{
+              margin:0;
+                background:var(--bg);
+            padding:28px;
+            color:#0f172a;
+         }
+
+         /* NAVBAR */
+         nav{
+              width:100%;
+              max-width:900px;
+              margin-bottom:20px;
+              text-align:center;
+         }
+         nav a{
+              text-decoration:none;
+              color:#4b2e2e;
+              margin:0 10px;
+              font-weight:600;
+         }
+
+         .sheet{
+              width:100%;
+              max-width:var(--maxw);
+              background:var(--card);
+              box-shadow:0 8px 40px rgba(45, 74, 204, 0.08);
+              border-radius:10px;
+              padding:28px;
+              box-sizing:border-box;
+         }
+         header{
+              display:flex;
+              align-items:center;
+              justify-content:space-between;
+              gap:16px;
+              flex-wrap:wrap;
+              border-bottom:1px solid #eef2f7;
+              padding-bottom:18px;
+              margin-bottom:18px;
+         }
+         .name{
+              font-size:24px;
+              font-weight:700;
+              letter-spacing:-0.2px;
+         }
+         .title{color:var(--muted); font-weight:600; font-size:14px}
+         .contact{
+              text-align:right;
+              font-size:13px;
+              color:var(--muted);
+         }
+         .grid{
+              display:grid;
+              grid-template-columns:2fr 1fr;
+              gap:20px;
+         }
+         main{padding-right:6px}
+         section{margin-bottom:18px}
+         h2{
+              font-size:14px;
+              margin:0 0 10px 0;
+              color:#0f172a;
+              text-transform:uppercase;
+              letter-spacing:1px;
+         }
+         p.lead{margin:0;color:var(--muted);}
+         .job{
+              margin-bottom:12px;
+         }
+         .job h3{margin:0;font-size:15px}
+         .meta{font-size:13px;color:var(--muted);margin-bottom:6px}
+         ul{margin:6px 0 0 18px;padding:0;color:var(--muted)}
+         .side{
+              background:linear-gradient(180deg, rgba(212,138,154,.1), rgba(212,138,154,.05));
+              padding:14px;
+              border-radius:8px;
+              min-height:180px;
+         }
+         .skill{display:flex;justify-content:space-between;font-size:13px;color:var(--muted);margin:6px 0}
+         .progress{height:8px;background:#e6eefc;border-radius:999px;overflow:hidden;margin-top:6px}
+         .bar{height:100%;background:var(--accent);border-radius:999px}
+         footer{font-size:12px;color:var(--muted);text-align:center;margin-top:12px}
+         @media (max-width:760px){
+              .grid{grid-template-columns:1fr}
+              .contact{text-align:left}
+         }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <nav>
+         <a href="index.html">Home</a> |
+         <a href="resume.html">Resume</a> |
+         <a href="scratch.html">Cake Inspiration</a>
+    </nav>
+
+    <div class="sheet" role="main">
+         <header>
+              <div>
+                    <div class="name">Leah Walton</div>
+                    <div class="title">Student • Provo, Utah</div>
+              </div>
+              <div class="contact">
+                    <div>leahwalton07@icloud.com</div>
+                    <div>+1 (775) 748-3840 • www.linkedin.com/in/leah-walton-6126353aa</div>
+              </div>
+         </header>
+
+         <div class="grid">
+              <main>
+
+                    <section>
+                         <h2>Summary</h2>
+                         <p class="lead">
+                              I am a freshman at BYU studying entrepreneurial management. I am hardworking and reliable, seeking a position where I can apply strong communication skills, efficiency, and attention to detail while contributing to a positive team environment and excellent customer experience.
+                         </p>
+                    </section>
+
+                    <section>
+                         <h2>Experience</h2>
+
+                         <div class="job">
+                              <h3>Owner/Baker — Leah Lou's Cakery</h3>
+                              <div class="meta">Provo, Utah • August 2020 – Present</div>
+                              <ul>
+                                    <li>Baked and decorated custom cakes and other treats, including wedding cakes</li>
+                                    <li>Communicated with customers about designs, flavors, pricing, and pickups</li>
+                                    <li>Managed multiple orders at once and consistently met deadlines</li>
+                                    <li>Handled payments and ensured high customer satisfaction</li>
+                              </ul>
+                         </div>
+
+                         <div class="job">
+                              <h3>Bakery Team Member — Nothing Bundt Cakes</h3>
+                              <div class="meta">Reno, Nevada • August 2023 – March 2024</div>
+                              <ul>
+                                    <li>Helped customers with orders and provided friendly customer service</li>
+                                    <li>Maintained a clean and organized workspace</li>
+                                    <li>Worked efficiently in a fast-paced environment</li>
+                              </ul>
+                         </div>
+                    </section>
+
+                    <section>
+                         <h2>Selected Projects</h2>
+
+                         <div class="job">
+                              <h3>Personal Website Project</h3>
+                              <div class="meta">Tech: HTML, CSS, JavaScript</div>
+                              <p class="lead">
+                                    Created a multi-page website using HTML and CSS. Included images, links, lists, and styling.
+                              </p>
+                         </div>
+
+                         <div class="job">
+                              <h3>HTML</h3>
+                              <div class="meta">IS 201 Web Development Course</div>
+                              <p class="lead">
+                                    Developed foundational skills in HTML and CSS, including building multi-page websites, linking pages, and applying basic styling.
+                              </p>
+                         </div>
+                    </section>
+
+                    <section>
+                         <h2>Education</h2>
+                         <div class="job">
+                              <h3>Entrepreneurial Management</h3>
+                              <div class="meta">Brigham Young University • Present</div>
+                              <p class="lead">Relevant coursework: Web Development, Databases, UI/UX</p>
+                         </div>
+                    </section>
+
+              </main>
+
+              <aside class="side">
+
+                    <section>
+                         <h2>Skills</h2>
+
+                         <div class="skill">
+                              <div>HTML & CSS</div>
+                              <div>Expert</div>
+                         </div>
+                         <div class="progress"><div class="bar" style="width:90%"></div></div>
+
+                         <div class="skill">
+                              <div>Customer Service</div>
+                              <div>Advanced</div>
+                         </div>
+                         <div class="progress"><div class="bar" style="width:80%"></div></div>
+
+                         <div class="skill">
+                              <div>Time Management</div>
+                              <div>Intermediate</div>
+                         </div>
+                         <div class="progress"><div class="bar" style="width:70%"></div></div>
+
+                    </section>
+
+                    <section>
+                         <h2>Tools</h2>
+                         <p class="lead">Git • VS Code • Chrome DevTools • Figma • Node.js</p>
+                    </section>
+
+                    <section>
+                         <h2>Languages</h2>
+                         <p class="lead">English (Native)</p>
+                    </section>
+
+              </aside>
+         </div>
+
+         <footer>
+              Last updated: Apr 9, 2026
+         </footer>
+    </div>
+
+</body>
+</html>
